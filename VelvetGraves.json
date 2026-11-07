@@ -1,6 +1,6 @@
 {
 	"Name": "Velvet Graves",
-	"Version": 1793440707,
+	"Version": 1794080578,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -1916,7 +1916,7 @@
 			"IsDisabled": false,
 			"Map": [
 				"8",
-				"33",
+				"34",
 				"54"
 			],
 			"BalanceTiers": [
@@ -2580,7 +2580,7 @@
 			"IsDisabled": false,
 			"Map": [
 				"0",
-				"46",
+				"6",
 				"13"
 			],
 			"BalanceTiers": [
@@ -2967,15 +2967,19 @@
 		{
 			"Name": "The Nemesis",
 			"KillerNotes": "",
-			"IsDisabled": true,
+			"IsDisabled": false,
 			"Map": [
-				0
+				"9",
+				"13",
+				"34"
 			],
 			"BalanceTiers": [
-				0
+				0,
+				3
 			],
 			"SurvivorBalanceTiers": [
-				0
+				0,
+				3
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
@@ -2987,14 +2991,26 @@
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
 			"AddonTiersBanned": [],
-			"IndividualAddonBans": [],
-			"ItemWhitelist": [],
+			"IndividualAddonBans": [
+				474,
+				477,
+				478
+			],
+			"ItemWhitelist": [
+				0,
+				6
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						1,
+						2,
+						3,
+						4
+					]
 				},
 				"Med-Kit": {
 					"Addons": []
@@ -3012,8 +3028,14 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [],
-			"KillerOfferings": []
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
 		},
 		{
 			"Name": "The Cenobite",
@@ -4029,9 +4051,9 @@
 			"KillerNotes": "",
 			"IsDisabled": false,
 			"Map": [
-				"4",
-				"42",
-				"9"
+				"0",
+				"8",
+				"49"
 			],
 			"BalanceTiers": [
 				0,
